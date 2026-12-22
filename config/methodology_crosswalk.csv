@@ -1,0 +1,31 @@
+classifier,label,family
+GPT,Machine Learning Application,ML/DL modelling
+GPT,Deep Learning Application,ML/DL modelling
+GPT,Predictive Modeling,ML/DL modelling
+GPT,Optimization Study,Optimisation
+GPT,Simulation-Based Research,Simulation
+GPT,Literature Review,Review
+GPT,Systematic Literature Review,Review
+GPT,Bibliometric Analysis,Review
+GPT,Survey Research,Survey/qualitative
+GPT,Case Study,Case study
+GPT,Experimental Study,Experimental
+GPT,Conceptual/Theoretical Study,Conceptual/framework
+GPT,Framework Development,Conceptual/framework
+GPT,Comparative Study,Comparative/mixed
+GPT,Mixed Methods,Comparative/mixed
+Gemini,Neural-network-based deep learning model development,ML/DL modelling
+Gemini,Machine learning-based statistical analysis,ML/DL modelling
+Gemini,Machine learning-based predictive modeling,ML/DL modelling
+Gemini,Multimodal computational content analysis using LLM and RAG frameworks,ML/DL modelling
+Gemini,Algorithm-based optimization study,Optimisation
+Gemini,BIM-integrated simulation analysis,Simulation
+Gemini,Simulation-based performance analysis study,Simulation
+Gemini,Systematic literature review using PRISMA methodology,Review
+Gemini,Comprehensive literature review and state-of-the-art analysis,Review
+Gemini,Bibliometric analysis using VOSviewer and co-occurrence analysis,Review
+Gemini,Survey research using structural equation modeling,Survey/qualitative
+Gemini,Survey-based statistical analysis,Survey/qualitative
+Gemini,Qualitative interview-based thematic analysis,Survey/qualitative
+Gemini,Case-study-based empirical analysis,Case study
+Gemini,Experimental laboratory-based analysis,Experimental

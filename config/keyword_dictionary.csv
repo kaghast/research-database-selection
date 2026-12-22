@@ -1,0 +1,28 @@
+pattern,normalised_keyword
+^(ai|artificial intelligence \(ai\)|artificial intelligence|artificial intelligence \(ai\))$,artificial intelligence
+^(ml|machine learning \(ml\)|machine learning|machine-learning)$,machine learning
+^(dl|deep learning \(dl\)|deep learning|deep-learning)$,deep learning
+^(bim|building information model(l)?ing( \(bim\))?|building information model(s)?)$,building information modelling
+^(generative ai|generative artificial intelligence( \(genai\))?|genai|generative ai \(genai\))$,generative ai
+^(large language model(s)?( \(llms?\))?|llms?)$,large language models
+^(iot|internet of things( \(iot\))?)$,internet of things
+^(digital twin(s)?)$,digital twin
+^(neural network(s)?|artificial neural network(s)?( \(ann\))?|ann(s)?)$,artificial neural networks
+^(cnn(s)?|convolutional neural network(s)?( \(cnn\))?)$,convolutional neural networks
+^(gan(s)?|generative adversarial network(s)?( \(gans?\))?)$,generative adversarial networks
+^(optimi[sz]ation)$,optimisation
+^(multi-objective optimi[sz]ation|multiobjective optimi[sz]ation)$,multi-objective optimisation
+^(smart cit(y|ies))$,smart cities
+^(genetic algorithm(s)?)$,genetic algorithms
+^(diffusion model(s)?)$,diffusion models
+^(point cloud(s)?)$,point clouds
+^(decision support system(s)?)$,decision support systems
+^(street view imagery|street view image(s)?)$,street view imagery
+^(surrogate model(l)?ing|surrogate model(s)?)$,surrogate modelling
+^(nlp|natural language processing( \(nlp\))?)$,natural language processing
+^(computer vision( \(cv\))?)$,computer vision
+^(architecture|architectural)$,architecture
+^(smart building(s)?)$,smart buildings
+^(explainable ai|explainable artificial intelligence( \(xai\))?|xai)$,explainable ai
+^(yapay zeka|yapay zekâ)$,artificial intelligence
+^(mimari tasarım)$,architectural design

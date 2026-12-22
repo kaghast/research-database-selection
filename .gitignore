@@ -1,0 +1,10 @@
+# raw database exports contain abstracts and keywords under provider terms of use
+data/raw/*
+!data/raw/README.md
+# intermediate files
+*.pkl
+__pycache__/
+.ipynb_checkpoints/
+# manual coding sheet with abstracts (keep local)
+manual_coding/*coding_sheet*.csv
+.DS_Store

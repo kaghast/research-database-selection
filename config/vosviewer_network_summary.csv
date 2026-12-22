@@ -1,0 +1,9 @@
+analysis,database,clusters,items,links,total_link_strength,min_occurrence,note
+abstract,WoS,3,575,56697,130223,10,
+abstract,Scopus,5,1985,512327,1469510,20,
+abstract,Avery,6,138,4115,8409,10,
+abstract,TR Dizin,4,10,16,18,3,
+keyword,WoS,8,390,9174,16191,10,check: not reproducible from author keywords in the merged export
+keyword,Scopus,5,1000,177251,771551,20,check: not reproducible from author keywords in the merged export
+keyword,Avery,5,1000,177050,771623,10,invalid: Avery export contains no keywords
+keyword,TR Dizin,3,5,6,18,2,

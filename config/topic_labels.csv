@@ -1,0 +1,11 @@
+kmeans_cluster,topic_id,label,records,top_terms
+0,T1,AI in architectural design and education,668,ai; architectural; intelligence; architecture; artificial intelligence; artificial; architectural design; education; students; digital; human; research
+1,T2,Computational design systems,1390,architectural; systems; paper; building; architectural design; computer; data; space; knowledge; process; model; architecture
+2,T3,BIM and digital construction management,706,bim; construction; information; building information; building; management; industry; digital; information modelling; modelling; technologies; data
+3,T4,Building energy and performance prediction,824,energy; building; buildings; consumption; machine learning; machine; performance; energy consumption; building energy; optimization; thermal; prediction
+4,T5,Neural networks and deep learning,809,neural; networks; neural networks; network; deep; deep learning; model; neural network; architectural; performance; models; detection
+5,T6,Urban perception and street-view analytics,311,urban; street; street view; view; urban design; perception; environment; visual; public; pedestrian; study; spatial
+6,T7,Smart and sustainable urban planning,473,urban; urban design; cities; planning; city; sustainable; urban planning; climate; development; smart; data; ai
+7,T8,Generative AI and image generation,470,generative; ai; architectural; generative ai; diffusion; generation; image; generative adversarial; adversarial; architectural design; models; text
+8,T9,Point clouds and scan-to-BIM,340,bim; 3d; point; information; building information; building; clouds; point clouds; semantic; point cloud; construction; data
+9,T10,Large language models,205,language; large language; language models; large; llms; models; llm; ai; natural language; natural; models llms; language model

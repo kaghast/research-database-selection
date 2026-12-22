@@ -1,0 +1,1224 @@
+{
+ "H1_gpt": {
+  "label": "Methodology (GPT)",
+  "n": 6196,
+  "chi2": 397.7312567517366,
+  "dof": 56,
+  "p": 5.258524632963134e-53,
+  "p_perm": 9.999000099990002e-05,
+  "V": 0.12668032271047228,
+  "df_star": 4,
+  "pct_exp_lt5": 36.0,
+  "crit": 3.402932835385335,
+  "sig_cells": [
+   {
+    "group": "Avery",
+    "cat": "Conceptual/Theoretical Study",
+    "z": 10.61,
+    "obs": 66,
+    "pct": 55.9
+   },
+   {
+    "group": "Scopus & WoS",
+    "cat": "Machine Learning Application",
+    "z": 10.04,
+    "obs": 517,
+    "pct": 33.8
+   },
+   {
+    "group": "TR Dizin only",
+    "cat": "Conceptual/Theoretical Study",
+    "z": 8.62,
+    "obs": 34,
+    "pct": 64.2
+   },
+   {
+    "group": "Scopus & WoS",
+    "cat": "Conceptual/Theoretical Study",
+    "z": -8.12,
+    "obs": 175,
+    "pct": 11.4
+   },
+   {
+    "group": "Scopus only",
+    "cat": "Machine Learning Application",
+    "z": -7.79,
+    "obs": 918,
+    "pct": 21.4
+   },
+   {
+    "group": "Scopus only",
+    "cat": "Simulation-Based Research",
+    "z": 4.48,
+    "obs": 177,
+    "pct": 4.1
+   }
+  ],
+  "benchmark": "small"
+ },
+ "H1_gemini": {
+  "label": "Methodology (Gemini)",
+  "n": 6196,
+  "chi2": 485.7655569668137,
+  "dof": 56,
+  "p": 8.649839370242787e-70,
+  "p_perm": 9.999000099990002e-05,
+  "V": 0.1399998785170225,
+  "df_star": 4,
+  "pct_exp_lt5": 30.666666666666664,
+  "crit": 3.402932835385335,
+  "sig_cells": [
+   {
+    "group": "Avery",
+    "cat": "Case-study-based empirical analysis",
+    "z": 11.91,
+    "obs": 71,
+    "pct": 60.2
+   },
+   {
+    "group": "Scopus only",
+    "cat": "BIM-integrated simulation analysis",
+    "z": 9.56,
+    "obs": 362,
+    "pct": 8.4
+   },
+   {
+    "group": "TR Dizin only",
+    "cat": "Case-study-based empirical analysis",
+    "z": 9.05,
+    "obs": 35,
+    "pct": 66.0
+   },
+   {
+    "group": "Scopus & WoS",
+    "cat": "BIM-integrated simulation analysis",
+    "z": -8.12,
+    "obs": 31,
+    "pct": 2.0
+   },
+   {
+    "group": "Scopus & WoS",
+    "cat": "Case-study-based empirical analysis",
+    "z": -8.08,
+    "obs": 173,
+    "pct": 11.3
+   },
+   {
+    "group": "Scopus & WoS",
+    "cat": "Machine learning-based predictive modeling",
+    "z": 7.16,
+    "obs": 184,
+    "pct": 12.0
+   },
+   {
+    "group": "Scopus only",
+    "cat": "Machine learning-based predictive modeling",
+    "z": -5.27,
+    "obs": 282,
+    "pct": 6.6
+   },
+   {
+    "group": "Scopus & WoS",
+    "cat": "Neural-network-based deep learning model development",
+    "z": 4.28,
+    "obs": 315,
+    "pct": 20.6
+   },
+   {
+    "group": "Scopus & WoS",
+    "cat": "Algorithm-based optimization study",
+    "z": 4.1,
+    "obs": 287,
+    "pct": 18.8
+   },
+   {
+    "group": "Avery",
+    "cat": "Neural-network-based deep learning model development",
+    "z": -3.73,
+    "obs": 5,
+    "pct": 4.2
+   }
+  ],
+  "benchmark": "small"
+ },
+ "kappa": {
+  "n_all": 6196,
+  "kappa_all": 0.28157828079290836,
+  "agree_all": 0.4123628147191737,
+  "n_sub": 4457,
+  "kappa_sub": 0.40412918141984333,
+  "agree_sub": 0.5732555530625981,
+  "unmapped_gpt": 0,
+  "unmapped_gem": 0
+ },
+ "H1_family": {
+  "label": "Methodology family (GPT)",
+  "n": 6196,
+  "chi2": 309.6793513637531,
+  "dof": 32,
+  "p": 3.3856451685993613e-47,
+  "p_perm": 9.999000099990002e-05,
+  "V": 0.11178162637476165,
+  "df_star": 4,
+  "pct_exp_lt5": 22.22222222222222,
+  "crit": 3.2607674884205338,
+  "sig_cells": [
+   {
+    "group": "Scopus & WoS",
+    "cat": "ML/DL modelling",
+    "z": 9.41,
+    "obs": 682,
+    "pct": 44.6
+   },
+   {
+    "group": "Avery",
+    "cat": "Conceptual/framework",
+    "z": 9.0,
+    "obs": 74,
+    "pct": 62.7
+   },
+   {
+    "group": "Scopus & WoS",
+    "cat": "Conceptual/framework",
+    "z": -8.89,
+    "obs": 272,
+    "pct": 17.8
+   },
+   {
+    "group": "TR Dizin only",
+    "cat": "Conceptual/framework",
+    "z": 7.8,
+    "obs": 39,
+    "pct": 73.6
+   },
+   {
+    "group": "Scopus only",
+    "cat": "ML/DL modelling",
+    "z": -6.5,
+    "obs": 1373,
+    "pct": 32.0
+   },
+   {
+    "group": "Scopus only",
+    "cat": "Simulation",
+    "z": 4.48,
+    "obs": 177,
+    "pct": 4.1
+   },
+   {
+    "group": "Scopus only",
+    "cat": "Conceptual/framework",
+    "z": 4.39,
+    "obs": 1206,
+    "pct": 28.1
+   },
+   {
+    "group": "TR Dizin only",
+    "cat": "ML/DL modelling",
+    "z": -4.17,
+    "obs": 4,
+    "pct": 7.5
+   },
+   {
+    "group": "Scopus & WoS",
+    "cat": "Simulation",
+    "z": -3.33,
+    "obs": 32,
+    "pct": 2.1
+   },
+   {
+    "group": "Scopus only",
+    "cat": "Optimisation",
+    "z": 3.31,
+    "obs": 256,
+    "pct": 6.0
+   }
+  ],
+  "benchmark": "small"
+ },
+ "topics_quality": {
+  "silhouette": {
+   "6": 0.010475402916895905,
+   "8": 0.008894086264640806,
+   "10": 0.009236586785301936,
+   "12": 0.008620140283702575,
+   "14": 0.008213187334132507
+  },
+  "ari_mean": 0.5635862493631193,
+  "ari_min": 0.47193172308714204,
+  "ari_max": 0.734837351348308,
+  "sizes": {
+   "0": 668,
+   "1": 1390,
+   "2": 706,
+   "3": 824,
+   "4": 809,
+   "5": 311,
+   "6": 473,
+   "7": 470,
+   "8": 340,
+   "9": 205
+  },
+  "top_terms": {
+   "0": [
+    "ai",
+    "architectural",
+    "intelligence",
+    "architecture",
+    "artificial intelligence",
+    "artificial",
+    "architectural design",
+    "education",
+    "students",
+    "digital",
+    "human",
+    "research"
+   ],
+   "1": [
+    "architectural",
+    "systems",
+    "paper",
+    "building",
+    "architectural design",
+    "computer",
+    "data",
+    "space",
+    "knowledge",
+    "process",
+    "model",
+    "architecture"
+   ],
+   "2": [
+    "bim",
+    "construction",
+    "information",
+    "building information",
+    "building",
+    "management",
+    "industry",
+    "digital",
+    "information modelling",
+    "modelling",
+    "technologies",
+    "data"
+   ],
+   "3": [
+    "energy",
+    "building",
+    "buildings",
+    "consumption",
+    "machine learning",
+    "machine",
+    "performance",
+    "energy consumption",
+    "building energy",
+    "optimization",
+    "thermal",
+    "prediction"
+   ],
+   "4": [
+    "neural",
+    "networks",
+    "neural networks",
+    "network",
+    "deep",
+    "deep learning",
+    "model",
+    "neural network",
+    "architectural",
+    "performance",
+    "models",
+    "detection"
+   ],
+   "5": [
+    "urban",
+    "street",
+    "street view",
+    "view",
+    "urban design",
+    "perception",
+    "environment",
+    "visual",
+    "public",
+    "pedestrian",
+    "study",
+    "spatial"
+   ],
+   "6": [
+    "urban",
+    "urban design",
+    "cities",
+    "planning",
+    "city",
+    "sustainable",
+    "urban planning",
+    "climate",
+    "development",
+    "smart",
+    "data",
+    "ai"
+   ],
+   "7": [
+    "generative",
+    "ai",
+    "architectural",
+    "generative ai",
+    "diffusion",
+    "generation",
+    "image",
+    "generative adversarial",
+    "adversarial",
+    "architectural design",
+    "models",
+    "text"
+   ],
+   "8": [
+    "bim",
+    "3d",
+    "point",
+    "information",
+    "building information",
+    "building",
+    "clouds",
+    "point clouds",
+    "semantic",
+    "point cloud",
+    "construction",
+    "data"
+   ],
+   "9": [
+    "language",
+    "large language",
+    "language models",
+    "large",
+    "llms",
+    "models",
+    "llm",
+    "ai",
+    "natural language",
+    "natural",
+    "models llms",
+    "language model"
+   ]
+  },
+  "n_features": 26095
+ },
+ "H2": {
+  "label": "Topic cluster",
+  "n": 6196,
+  "chi2": 1084.1922316030689,
+  "dof": 36,
+  "p": 3.25602381927554e-204,
+  "p_perm": 9.999000099990002e-05,
+  "V": 0.20915461193759396,
+  "df_star": 4,
+  "pct_exp_lt5": 12.0,
+  "crit": 3.2905267314919255,
+  "sig_cells": [
+   {
+    "group": "Avery",
+    "cat": "0",
+    "z": 19.56,
+    "obs": 78,
+    "pct": 66.1
+   },
+   {
+    "group": "Scopus only",
+    "cat": "2",
+    "z": 13.92,
+    "obs": 649,
+    "pct": 15.1
+   },
+   {
+    "group": "Scopus & WoS",
+    "cat": "2",
+    "z": -11.8,
+    "obs": 47,
+    "pct": 3.1
+   },
+   {
+    "group": "Scopus only",
+    "cat": "8",
+    "z": 11.34,
+    "obs": 329,
+    "pct": 7.7
+   },
+   {
+    "group": "TR Dizin only",
+    "cat": "0",
+    "z": 9.91,
+    "obs": 28,
+    "pct": 52.8
+   },
+   {
+    "group": "Scopus & WoS",
+    "cat": "8",
+    "z": -9.69,
+    "obs": 9,
+    "pct": 0.6
+   },
+   {
+    "group": "Scopus only",
+    "cat": "5",
+    "z": -9.58,
+    "obs": 139,
+    "pct": 3.2
+   },
+   {
+    "group": "Scopus & WoS",
+    "cat": "3",
+    "z": 9.34,
+    "obs": 311,
+    "pct": 20.3
+   },
+   {
+    "group": "Scopus & WoS",
+    "cat": "5",
+    "z": 8.81,
+    "obs": 142,
+    "pct": 9.3
+   },
+   {
+    "group": "Scopus only",
+    "cat": "0",
+    "z": -8.6,
+    "obs": 365,
+    "pct": 8.5
+   },
+   {
+    "group": "Scopus only",
+    "cat": "1",
+    "z": 7.5,
+    "obs": 1075,
+    "pct": 25.1
+   },
+   {
+    "group": "Scopus only",
+    "cat": "3",
+    "z": -6.79,
+    "obs": 486,
+    "pct": 11.3
+   },
+   {
+    "group": "Scopus & WoS",
+    "cat": "1",
+    "z": -6.57,
+    "obs": 250,
+    "pct": 16.4
+   },
+   {
+    "group": "Scopus only",
+    "cat": "6",
+    "z": -5.3,
+    "obs": 276,
+    "pct": 6.4
+   },
+   {
+    "group": "WoS only",
+    "cat": "5",
+    "z": 5.26,
+    "obs": 27,
+    "pct": 12.8
+   },
+   {
+    "group": "Scopus & WoS",
+    "cat": "6",
+    "z": 4.91,
+    "obs": 161,
+    "pct": 10.5
+   },
+   {
+    "group": "Scopus & WoS",
+    "cat": "7",
+    "z": 4.79,
+    "obs": 159,
+    "pct": 10.4
+   },
+   {
+    "group": "Scopus only",
+    "cat": "7",
+    "z": -4.68,
+    "obs": 280,
+    "pct": 6.5
+   },
+   {
+    "group": "WoS only",
+    "cat": "0",
+    "z": 4.12,
+    "obs": 41,
+    "pct": 19.4
+   },
+   {
+    "group": "Avery",
+    "cat": "3",
+    "z": -4.02,
+    "obs": 1,
+    "pct": 0.8
+   },
+   {
+    "group": "WoS only",
+    "cat": "2",
+    "z": -3.76,
+    "obs": 7,
+    "pct": 3.3
+   },
+   {
+    "group": "Avery",
+    "cat": "4",
+    "z": -3.7,
+    "obs": 2,
+    "pct": 1.7
+   },
+   {
+    "group": "Avery",
+    "cat": "2",
+    "z": -3.64,
+    "obs": 1,
+    "pct": 0.8
+   },
+   {
+    "group": "Scopus & WoS",
+    "cat": "4",
+    "z": 3.35,
+    "obs": 238,
+    "pct": 15.6
+   }
+  ],
+  "benchmark": "medium"
+ },
+ "H3": {
+  "n_mentions": 27138,
+  "n_records": 5079,
+  "chi2": 399.7004319428967,
+  "dof": 40,
+  "p": 7.543685743961012e-61,
+  "p_perm": 0.0001999600079984003,
+  "V": 0.08581503657031306,
+  "df_star": 2,
+  "benchmark": "small",
+  "pct_exp_lt5": 14.285714285714285,
+  "crit": 3.354999669391587,
+  "sig_cells": [
+   {
+    "group": "Scopus only",
+    "cat": "building information modelling",
+    "z": 13.06
+   },
+   {
+    "group": "Scopus & WoS",
+    "cat": "building information modelling",
+    "z": -11.86
+   },
+   {
+    "group": "Scopus only",
+    "cat": "architectural design",
+    "z": -8.57
+   },
+   {
+    "group": "Scopus & WoS",
+    "cat": "architectural design",
+    "z": 7.12
+   },
+   {
+    "group": "Scopus & WoS",
+    "cat": "machine learning",
+    "z": 5.84
+   },
+   {
+    "group": "Scopus only",
+    "cat": "digital twin",
+    "z": 5.75
+   },
+   {
+    "group": "Scopus only",
+    "cat": "machine learning",
+    "z": -5.3
+   },
+   {
+    "group": "Scopus & WoS",
+    "cat": "digital twin",
+    "z": -5.2
+   },
+   {
+    "group": "Scopus only",
+    "cat": "urban design",
+    "z": -5.12
+   },
+   {
+    "group": "Scopus & WoS",
+    "cat": "urban design",
+    "z": 4.77
+   },
+   {
+    "group": "WoS only",
+    "cat": "architectural design",
+    "z": 4.12
+   },
+   {
+    "group": "WoS only",
+    "cat": "building information modelling",
+    "z": -3.92
+   },
+   {
+    "group": "Scopus only",
+    "cat": "generative design",
+    "z": -3.85
+   },
+   {
+    "group": "Scopus & WoS",
+    "cat": "generative design",
+    "z": 3.63
+   }
+  ],
+  "top20": [
+   "machine learning",
+   "artificial intelligence",
+   "building information modelling",
+   "deep learning",
+   "architectural design",
+   "computer vision",
+   "artificial neural networks",
+   "generative ai",
+   "urban design",
+   "energy efficiency",
+   "internet of things",
+   "digital twin",
+   "generative design",
+   "architecture",
+   "large language models",
+   "convolutional neural networks",
+   "multi-objective optimisation",
+   "sustainability",
+   "optimisation",
+   "generative adversarial networks"
+  ],
+  "group_top20": {
+   "Scopus only": [
+    "machine learning",
+    "artificial intelligence",
+    "building information modelling",
+    "deep learning",
+    "computer vision",
+    "digital twin",
+    "artificial neural networks",
+    "generative ai",
+    "internet of things",
+    "architectural design",
+    "energy efficiency",
+    "large language models",
+    "urban design",
+    "interior design",
+    "convolutional neural networks",
+    "architecture",
+    "sustainability",
+    "optimisation",
+    "generative design",
+    "decision support systems"
+   ],
+   "Scopus & WoS": [
+    "machine learning",
+    "artificial intelligence",
+    "architectural design",
+    "deep learning",
+    "computer vision",
+    "urban design",
+    "artificial neural networks",
+    "generative ai",
+    "generative design",
+    "energy efficiency",
+    "building information modelling",
+    "built environment",
+    "internet of things",
+    "generative adversarial networks",
+    "surrogate modelling",
+    "multi-objective optimisation",
+    "architecture",
+    "large language models",
+    "thermal comfort",
+    "street view imagery"
+   ],
+   "WoS only": [
+    "machine learning",
+    "artificial intelligence",
+    "architectural design",
+    "deep learning",
+    "computer vision",
+    "urban design",
+    "architecture",
+    "built environment",
+    "generative design",
+    "street view imagery",
+    "energy efficiency",
+    "architectural education",
+    "creativity",
+    "building information modelling",
+    "surrogate modelling",
+    "design",
+    "generative ai",
+    "multi-objective optimisation",
+    "artificial neural networks",
+    "literature review"
+   ]
+  },
+  "jaccard_top20": {
+   "Scopus only vs Scopus & WoS": 0.5384615384615384,
+   "Scopus only vs WoS only": 0.42857142857142855,
+   "Scopus & WoS vs WoS only": 0.6666666666666666
+  },
+  "records_without_kw": 946
+ },
+ "spread_method": {
+  "Conceptual/Theoretical Study": 52.8,
+  "Machine Learning Application": 28.1,
+  "Case Study": 10.9,
+  "Deep Learning Application": 9.2,
+  "Literature Review": 7.1,
+  "Survey Research": 7.1,
+  "Comparative Study": 5.7,
+  "Experimental Study": 3.8,
+  "Simulation-Based Research": 3.3,
+  "Systematic Literature Review": 3.3,
+  "Framework Development": 3.1,
+  "Optimization Study": 2.6,
+  "Bibliometric Analysis": 1.9,
+  "Predictive Modeling": 1.9,
+  "Mixed Methods": 0.2
+ },
+ "spread_topic": {
+  "0": 57.6,
+  "3": 19.5,
+  "1": 15.7,
+  "2": 14.3,
+  "4": 13.9,
+  "5": 12.8,
+  "8": 7.7,
+  "7": 7.3,
+  "6": 6.8,
+  "9": 3.7
+ },
+ "RQ3b_method": {
+  "top5": {
+   "WoS": [
+    "Machine Learning Application",
+    "Conceptual/Theoretical Study",
+    "Deep Learning Application",
+    "Literature Review",
+    "Case Study"
+   ],
+   "Scopus": [
+    "Machine Learning Application",
+    "Conceptual/Theoretical Study",
+    "Deep Learning Application",
+    "Literature Review",
+    "Framework Development"
+   ],
+   "Avery": [
+    "Conceptual/Theoretical Study",
+    "Machine Learning Application",
+    "Framework Development",
+    "Literature Review",
+    "Case Study"
+   ],
+   "TR Dizin": [
+    "Conceptual/Theoretical Study",
+    "Framework Development",
+    "Comparative Study",
+    "Optimization Study",
+    "Machine Learning Application"
+   ]
+  },
+  "pairs": [
+   {
+    "pair": "WoS\u2013Scopus",
+    "rho": 0.98,
+    "jac5": 0.67,
+    "jsd": 0.013
+   },
+   {
+    "pair": "WoS\u2013Avery",
+    "rho": 0.73,
+    "jac5": 0.67,
+    "jsd": 0.235
+   },
+   {
+    "pair": "WoS\u2013TR Dizin",
+    "rho": 0.46,
+    "jac5": 0.25,
+    "jsd": 0.372
+   },
+   {
+    "pair": "Scopus\u2013Avery",
+    "rho": 0.77,
+    "jac5": 0.67,
+    "jsd": 0.183
+   },
+   {
+    "pair": "Scopus\u2013TR Dizin",
+    "rho": 0.53,
+    "jac5": 0.43,
+    "jsd": 0.288
+   },
+   {
+    "pair": "Avery\u2013TR Dizin",
+    "rho": 0.58,
+    "jac5": 0.43,
+    "jsd": 0.111
+   }
+  ],
+  "top1": {
+   "WoS": [
+    "Machine Learning Application",
+    32.2
+   ],
+   "Scopus": [
+    "Machine Learning Application",
+    24.7
+   ],
+   "Avery": [
+    "Conceptual/Theoretical Study",
+    56.8
+   ],
+   "TR Dizin": [
+    "Conceptual/Theoretical Study",
+    64.8
+   ]
+  },
+  "concentration": {
+   "WoS": {
+    "norm_entropy": 0.812,
+    "hhi": 0.157,
+    "n": 1752
+   },
+   "Scopus": {
+    "norm_entropy": 0.847,
+    "hhi": 0.13,
+    "n": 5834
+   },
+   "Avery": {
+    "norm_entropy": 0.529,
+    "hhi": 0.368,
+    "n": 118
+   },
+   "TR Dizin": {
+    "norm_entropy": 0.49,
+    "hhi": 0.44,
+    "n": 54
+   }
+  }
+ },
+ "RQ3b_topic": {
+  "top5": {
+   "WoS": [
+    "3",
+    "1",
+    "4",
+    "0",
+    "6"
+   ],
+   "Scopus": [
+    "1",
+    "3",
+    "4",
+    "2",
+    "0"
+   ],
+   "Avery": [
+    "0",
+    "1",
+    "6",
+    "7",
+    "5"
+   ],
+   "TR Dizin": [
+    "0",
+    "7",
+    "6",
+    "1",
+    "2"
+   ]
+  },
+  "pairs": [
+   {
+    "pair": "WoS\u2013Scopus",
+    "rho": 0.75,
+    "jac5": 0.67,
+    "jsd": 0.054
+   },
+   {
+    "pair": "WoS\u2013Avery",
+    "rho": 0.42,
+    "jac5": 0.43,
+    "jsd": 0.309
+   },
+   {
+    "pair": "WoS\u2013TR Dizin",
+    "rho": 0.39,
+    "jac5": 0.43,
+    "jsd": 0.26
+   },
+   {
+    "pair": "Scopus\u2013Avery",
+    "rho": 0.1,
+    "jac5": 0.25,
+    "jsd": 0.358
+   },
+   {
+    "pair": "Scopus\u2013TR Dizin",
+    "rho": 0.43,
+    "jac5": 0.43,
+    "jsd": 0.268
+   },
+   {
+    "pair": "Avery\u2013TR Dizin",
+    "rho": 0.63,
+    "jac5": 0.67,
+    "jsd": 0.062
+   }
+  ],
+  "top1": {
+   "WoS": [
+    "3",
+    19.2
+   ],
+   "Scopus": [
+    "1",
+    22.7
+   ],
+   "Avery": [
+    "0",
+    66.1
+   ],
+   "TR Dizin": [
+    "0",
+    51.9
+   ]
+  },
+  "concentration": {
+   "WoS": {
+    "norm_entropy": 0.91,
+    "hhi": 0.134,
+    "n": 1752
+   },
+   "Scopus": {
+    "norm_entropy": 0.941,
+    "hhi": 0.129,
+    "n": 5834
+   },
+   "Avery": {
+    "norm_entropy": 0.529,
+    "hhi": 0.463,
+    "n": 118
+   },
+   "TR Dizin": {
+    "norm_entropy": 0.654,
+    "hhi": 0.318,
+    "n": 54
+   }
+  }
+ },
+ "RQ3b_kw": {
+  "pairs": [
+   {
+    "pair": "WoS\u2013Scopus",
+    "rho": 0.93,
+    "jac20": 0.67,
+    "jsd": 0.04
+   },
+   {
+    "pair": "WoS\u2013TR Dizin",
+    "rho": -0.08,
+    "jac20": 0.14,
+    "jsd": 0.396
+   },
+   {
+    "pair": "Scopus\u2013TR Dizin",
+    "rho": -0.04,
+    "jac20": 0.14,
+    "jsd": 0.368
+   }
+  ],
+  "top10": {
+   "WoS": [
+    [
+     "machine learning",
+     420
+    ],
+    [
+     "artificial intelligence",
+     280
+    ],
+    [
+     "architectural design",
+     135
+    ],
+    [
+     "deep learning",
+     120
+    ],
+    [
+     "computer vision",
+     85
+    ],
+    [
+     "urban design",
+     83
+    ],
+    [
+     "artificial neural networks",
+     74
+    ],
+    [
+     "generative ai",
+     60
+    ],
+    [
+     "generative design",
+     53
+    ],
+    [
+     "energy efficiency",
+     49
+    ]
+   ],
+   "Scopus": [
+    [
+     "machine learning",
+     1009
+    ],
+    [
+     "artificial intelligence",
+     856
+    ],
+    [
+     "building information modelling",
+     590
+    ],
+    [
+     "deep learning",
+     360
+    ],
+    [
+     "computer vision",
+     212
+    ],
+    [
+     "architectural design",
+     208
+    ],
+    [
+     "artificial neural networks",
+     181
+    ],
+    [
+     "generative ai",
+     159
+    ],
+    [
+     "urban design",
+     151
+    ],
+    [
+     "internet of things",
+     130
+    ]
+   ],
+   "TR Dizin": [
+    [
+     "artificial intelligence",
+     23
+    ],
+    [
+     "generative ai",
+     4
+    ],
+    [
+     "human-ai collaboration",
+     3
+    ],
+    [
+     "text-to-image",
+     3
+    ],
+    [
+     "landscape architecture",
+     3
+    ],
+    [
+     "architecture",
+     2
+    ],
+    [
+     "architectural education",
+     2
+    ],
+    [
+     "design studio",
+     2
+    ],
+    [
+     "building information modelling",
+     2
+    ],
+    [
+     "environmental analysis",
+     2
+    ]
+   ]
+  },
+  "kw_coverage": {
+   "WoS": 0.9286529680365296,
+   "Scopus": 0.8404182379156668,
+   "Avery": 0.0,
+   "TR Dizin": 1.0
+  }
+ },
+ "metadata": {
+  "WoS": {
+   "abstract_mean_chars": 1526.369292237443,
+   "kw": 0.9286529680365296,
+   "doi": 0.9052511415525114,
+   "n": 1752
+  },
+  "Scopus": {
+   "abstract_mean_chars": 1468.8184778882414,
+   "kw": 0.8404182379156668,
+   "doi": 0.8909838875557079,
+   "n": 5834
+  },
+  "Avery": {
+   "abstract_mean_chars": 731.9322033898305,
+   "kw": 0.0,
+   "doi": 0.0,
+   "n": 118
+  },
+  "TR Dizin": {
+   "abstract_mean_chars": 263.537037037037,
+   "kw": 1.0,
+   "doi": 1.0,
+   "n": 54
+  }
+ },
+ "tr_turkish_abstracts": 4,
+ "doc_types": {
+  "WoS": {
+   "Article": 1124,
+   "Proceedings Paper": 399,
+   "Review": 134,
+   "Article; Early Access": 52
+  },
+  "Scopus": {
+   "Article": 2674,
+   "Conference paper": 2365,
+   "Review": 347,
+   "Book chapter": 251
+  },
+  "Avery": {
+   "Journal Article": 116,
+   "Exhibition Review": 1,
+   "Interview": 1
+  },
+  "TR Dizin": {
+   "Article": 54
+  }
+ }
+}

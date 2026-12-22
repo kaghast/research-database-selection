@@ -1,0 +1,30 @@
+{
+ "subset_scopus_wos_Methodology - GPT": {
+  "chi2": 183.80245688348535,
+  "dof": 28,
+  "p": 7.62179932162266e-25,
+  "n": 6025,
+  "V": 0.12350431540614559
+ },
+ "subset_scopus_wos_topic": {
+  "chi2": 560.9327381209824,
+  "dof": 18,
+  "p": 1.5312666035417817e-107,
+  "n": 6025,
+  "V": 0.21575549749389172
+ },
+ "conference_share_by_group": {
+  "Avery": 0.0,
+  "Scopus & WoS": 0.205,
+  "Scopus only": 0.502,
+  "TR Dizin only": 0.0,
+  "WoS only": 0.332
+ },
+ "caad_unique_records": 385,
+ "caad_by_group": {
+  "Scopus only": 313,
+  "Scopus & WoS": 65,
+  "WoS only": 7
+ },
+ "tr_dizin_turkish_abstracts": 3
+}

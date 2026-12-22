@@ -1,0 +1,9 @@
+analysis,database,clusters,items,links,total_link_strength,min_occurrence,note,density,avg_degree
+abstract,WoS,3,575,56697,130223,10,,0.344,197.2
+abstract,Scopus,5,1985,512327,1469510,20,,0.26,516.2
+abstract,Avery,6,138,4115,8409,10,,0.435,59.6
+abstract,TR Dizin,4,10,16,18,3,,0.356,3.2
+keyword,WoS,8,390,9174,16191,10,check: not reproducible from author keywords in the merged export,0.121,47.0
+keyword,Scopus,5,1000,177251,771551,20,check: not reproducible from author keywords in the merged export,0.355,354.5
+keyword,Avery,5,1000,177050,771623,10,invalid: Avery export contains no keywords,,
+keyword,TR Dizin,3,5,6,18,2,,0.6,2.4
